@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Inteligente - Animaciones y Color</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    
+    <!-- TensorFlow.js y Speech Commands (Teachable Machine) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@1.3.1/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/speech-commands@0.4.0/dist/speech-commands.min.js"></script>
+</head>
+<body>
+    <div class="sky-container">
+        <div class="sky sky-day"></div>
+        <div class="sky sky-night"></div>
+        
+        <div class="celestial sun"></div>
+        <div class="celestial moon"></div>
+        
+        <div class="stars">
+            <div class="star s1"></div><div class="star s2"></div><div class="star s3"></div>
+            <div class="star s4"></div><div class="star s5"></div><div class="star s6"></div>
+        </div>
+        
+        <div class="clouds">
+            <div class="cloud c1"></div>
+            <div class="cloud c2"></div>
+            <div class="cloud c3"></div>
+            <div class="cloud c4"></div>
+        </div>
+    </div>
+
+    <div class="scene">
+        <div class="hills">
+            <div class="hill hill-1"></div>
+            <div class="hill hill-2"></div>
+        </div>
+        
+        <div class="yard">
+            <!-- Arboles Traseros -->
+            <div class="tree-container t1">
+                <div class="tree-leaves"></div>
+                <div class="tree-trunk"></div>
+            </div>
+            <div class="tree-container t2">
+                <div class="tree-leaves"></div>
+                <div class="tree-trunk"></div>
+            </div>
+
+            <!-- Camino de Piedras -->
+            <div class="stone-path">
+                <div class="stone stone-1"></div>
+                <div class="stone stone-2"></div>
+                <div class="stone stone-3"></div>
+                <div class="stone stone-4"></div>
+                <div class="stone stone-5"></div>
+            </div>
+            
+            <!-- Flores -->
+            <div class="flower flower-1"></div>
+            <div class="flower flower-2"></div>
+            <div class="flower flower-3"></div>
+            <div class="flower flower-4"></div>
+            <div class="flower flower-5"></div>
+            <div class="flower flower-6"></div>
+        </div>
+        
+        <div class="house-container">
+            <div class="house">
+                <div class="roof">
+                    <div class="roof-shadow"></div>
+                    <div class="chimney"></div>
+                </div>
+                <div class="house-front">
+                    <!-- Ventana Izquierda -->
+                    <div class="window window-left">
+                        <div class="window-glass"></div>
+                        <div class="curtain"></div>
+                    </div>
+                    
+                    <!-- Puerta Central -->
+                    <div class="door-frame">
+                        <div class="door">
+                            <div class="door-window"></div>
+                            <div class="knob"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Ventana Derecha -->
+                    <div class="window window-right">
+                        <div class="window-glass"></div>
+                        <div class="curtain"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interfaz UI Superior -->
+    <div class="ui-container">
+        <h1>Mi Casa Animada</h1>
+        <button id="start-btn">Iniciar Escucha</button>
+        <div id="status">Esperando...</div>
+        <div id="detected-sound">Sonido: Ninguno</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
